@@ -1,0 +1,9 @@
+# Design
+
+|   | 1. Big Challenges | 2. Baseline | 3. Intermediate | 4. Advanced | 5. Expert |
+| - | -------------- | -------- | ------------ | -------- | ------ |
+| Efficiency | Bloated design with superfluous parts | | Mostly well designed with some isolated parts that need maintenance | | Concise design only containing what is needed|
+| Changeability | The design is not changeable| Changes require a lot of effort, using new versions requires substantial efforts | | Changes can be done effortless, new releases can be published seamlessly, upgrading to new versions is likewise effortless| Changes are documented and requests for changes can easily be made|
+| Maintainability | The design is complex, does not follow standard patterns and no indepth knowledge is missing | | The design follows standard patterns in most parts but changes require expert knowledge | | The design follows standard patterns, constantly reviewed, easy to learn and knowledge is widespread |
+| Scalability | State of the application is distributed, components following the design must only be [Singletons](https://en.wikipedia.org/wiki/Singleton_pattern) | Components can be scaled but not independently of each other | Components following the design an be scaled independently of each other | Components adhering to the design can be scaled seemingly, clear distinction between stateless and stateful components | Stateful components are scalable as well |
+| Extensibility / Reusability | The design can not be reused or extended (e.g private visibility) | Reuse is possible with a high degree of effort, extensions are possible but tied to the implementation details | The design can be reused with reasonable effort, extensions can be done but require considerable knowledge of the design | | Reuse even in other systems requires little effort, extensions can be done with little effort on well designed extension points |
